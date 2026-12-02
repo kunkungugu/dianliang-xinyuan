@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>点亮 · 3D 场景</title>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+  html, body { margin: 0; height: 100%; background: #0a1a2e; color: #d6eaf0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  model-viewer { width: 100%; height: 100%; background: #0a1a2e; }
+  .title { position: fixed; left: 0; right: 0; top: 12px; text-align: center; font-size: 15px; opacity: .9; pointer-events: none; }
+  .hint { position: fixed; left: 0; right: 0; bottom: 14px; text-align: center; font-size: 14px; opacity: .85; pointer-events: none; }
+</style>
+</head>
+<body>
+<div class="title">《点亮》AI 和平鸽互动装置 · 3D 场景</div>
+<model-viewer src="dianliang-scene.glb" alt="点亮展厅 3D 场景" camera-controls auto-rotate interaction-prompt="auto" shadow-intensity="0.5" environment-image="neutral" loading="eager"></model-viewer>
+<div class="hint">手指拖动旋转 · 双指缩放 · 模型加载需要一点时间</div>
+</body>
+</html>
